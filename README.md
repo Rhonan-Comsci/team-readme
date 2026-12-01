@@ -8,6 +8,11 @@ We are Grade 9 students at Philippine Science High School System pursuing a STEM
 **Rhonan Zeus C. Batalon | Student A | [Rhonan-Comsci](https://github.com/Rhonan-Comsci)**
 
 **Renier B. Soriano      | Student B | [reniersoriano](https://github.com/reniersoriano)**
+## Tools We Use
+
+* **GitHub** – Version control and code collaboration
+* **VS Code** – Code editing and debugging
+* **Discord** – Team communication and quick voice calls
 
 ## Contact
 Ask us questions through the Issues tab.
