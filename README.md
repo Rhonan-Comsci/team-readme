@@ -1,7 +1,7 @@
 # THE larpers
 ## About
 
-This repository is for our branching and merge conflict activity.
+We are Grade 9 Potassium, this is to show what we know about Readmes. Our course is Computer Science 3 and our instructor is Sir Kyle.
 ## Members
 
 **Rhonan Zeus C. Batalon | Student A | [Rhonan-Comsci](https://github.com/Rhonan-Comsci)**
