@@ -9,7 +9,3 @@ This repository is for our branching and merge conflict activity.
 **Renier B. Soriano      | Student B | [reniersoriano](https://github.com/reniersoriano)**
 
 
-This repository is for our branching and merge conflict activity.
-
-## Contact
-Ask us questions through the Issues tab.
