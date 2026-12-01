@@ -14,6 +14,12 @@ We are Grade 9 students at Philippine Science High School System pursuing a STEM
 * **VS Code** – Code editing and debugging
 * **Discord** – Team communication and quick voice calls
 
+## Meeting Schedule
+| Day | Time | Focus / Location |
+| :--- | :--- | :--- |
+| Monday | 1:30 PM - 2:20 PM | Weekly Sync (In-Person) |
+| Tuesday | 1:30 PM - 2:20 PM | Sprint Wrap-up (In-person) |
+| Friday | 2:00 PM - 3:00 PM | Code Review (Zoom) |
 ## Contact
 Ask us questions through the Issues tab.
 ## Learning Goals
