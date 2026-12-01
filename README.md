@@ -1,4 +1,9 @@
 # THE larpers
+## Table of Contents
+- [Members](#members)
+- [Tools We Use](#tools-we-use)
+- [Meeting Schedule](#meeting-schedule)
+
 ## About
 
 We are Grade 9 Potassium, this is to show what we know about Readmes. Our course is Computer Science 3 and our instructor is Sir Kyle.
