@@ -1,7 +1,7 @@
 # THE larpers
 ## About
 
-This repository is for our branching and merge conflict activity.
+We are Grade 9 students at Philippine Science High School System pursuing a STEM-focused curriculum.
 ## Members
 
 **Rhonan Zeus C. Batalon | Student A | [Rhonan-Comsci](https://github.com/Rhonan-Comsci)**
