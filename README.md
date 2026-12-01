@@ -12,7 +12,7 @@ This repository is for our branching and merge conflict activity.
 Ask us questions through the Issues tab.
 ## Learning Goals
 - **Learn coding**
-Comment view- Learn science
+- Learn science
 - Becoming better at problem solving
 
 
